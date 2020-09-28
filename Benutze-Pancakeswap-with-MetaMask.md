@@ -1,25 +1,25 @@
-# Using PancakeSwap with Metamask
+# Benutze Pancakeswap mit Metamask
 
-Import your generated Wallet with the Mnemonic Seed 12 Words or create a New one.
+Importiere dein Wallet aus der Binance Smart Chain Wallet oder erstelle ein neues Wallet
 
-Go to your MetMask Settings
+Gehe zu deinen MetaMask Einstellungen
 
 ![](https://github.com/alpencash/bsc-pancakeswap/blob/master/meta1.JPG)
 
 
-Select Networks
+Wähle Netzwerk
 
 ![](https://github.com/alpencash/bsc-pancakeswap/blob/master/meta2.JPG)
 
-Add Network
+Netzwerk hinzufügen
 
 ![](https://github.com/alpencash/bsc-pancakeswap/blob/master/meta3.JPG)
 
-And fill out the following things
+Fülle folgende Dinge aus
 
 ![](https://github.com/alpencash/bsc-pancakeswap/blob/master/meta4.JPG)
 
-Now visit the official https://pancakeswap.finance/ website and unlock your wallet and connect Metamask
+Nun surfe zur offiziellen https://pancakeswap.finance/ Webseite und entsperre mit MetaMask dein Wallet und Verbinde dein Wallet
 
 ![](https://github.com/alpencash/bsc-pancakeswap/blob/master/meta5.JPG)
 
