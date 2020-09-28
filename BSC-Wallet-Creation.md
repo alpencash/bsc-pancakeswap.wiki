@@ -12,6 +12,24 @@ Add the Binance Chain Wallet as an extention.
 
 Click "I do not own a wallet"
 
+![](https://github.com/alpencash/bsc-pancakeswap/blob/master/bsc1.JPG)
+
+Select a strong password:
+
+![](https://github.com/alpencash/bsc-pancakeswap/blob/master/bsc2.JPG)
+
+Back up your Mnemonic and also the private key
+
+![](https://github.com/alpencash/bsc-pancakeswap/blob/master/bsc3.JPG)
+
+Confirm Your Mnemonic
+
+![](https://github.com/alpencash/bsc-pancakeswap/blob/master/bsc4.JPG)
+
+Select the Binance Smart Chain Network:
+
+![](https://github.com/alpencash/bsc-pancakeswap/blob/master/bsc5.JPG)
+
 
 
 
